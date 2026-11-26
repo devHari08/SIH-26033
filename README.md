@@ -34,7 +34,7 @@ The platform also provides market price information, AI-based demand predictions
 
 2.How It Solves the Problem
 
-TechnoFarm reduces unnecessary intermediaries by allowing farmers and buyers to interact directly. This helps farmers receive better prices while consumers can purchase fresh produce at lower prices.
+TechnoFarm reduces unnecessary intermediaries by allowing farmers and buyers to interact directly. This helps farmers receive better prices while consumers can purchase fresh products at lower prices.
 
 3.Uniqueness of the Solution
 
