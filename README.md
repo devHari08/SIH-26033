@@ -1,7 +1,7 @@
 # Smart India Hackathon Workshop
-# Date:
-## Reference Number:
-## Name:
+# Date:25.11.2026
+## Reference Number:26018618
+## Name:Hari Haran R
 
 ## Problem Title
 SIH 26033: Multiple intermediaries reduce farmers earnings and increase consumer prices.
@@ -26,27 +26,67 @@ Benefits:
 • Reduced supply chain inefficiencies.
 
 ## Proposed Solution
-Remove These Lines
-1. Detailed explanation of the proposed solution
-2. How it addresses the problem
-3. Innovation and uniqueness of the solution
+1.Detailed Explanation of the Proposed Solution
+
+We propose TechnoFarm, a digital marketplace that directly connects farmers with consumers, retailers and bulk buyers. Farmers can list their products, set prices and receive orders without depending on multiple middlemen.
+
+The platform also provides market price information, AI-based demand predictions and data which supports in make selling and purchasing agricultural products easier.
+
+2.How It Solves the Problem
+
+TechnoFarm reduces unnecessary intermediaries by allowing farmers and buyers to interact directly. This helps farmers receive better prices while consumers can purchase fresh produce at lower prices.
+
+3.Uniqueness of the Solution
+
+The platform combines direct selling with AI-based demand prediction and smart route planning(for buyers to buy the goods). It also supports bulk orders and price comparisons.
+
 
 ## Technical Approach
-Remove These Lines
-1. Technologies to be used (e.g. programming languages, frameworks, hardware)
-2. Methodology and process for implementation <b>(Flow Charts/Images/ working prototype)</b>
+1.Technologies to Be Used
+
+Frontend: HTML, CSS, JavaScript and React.js
+
+Backend: Python and Django
+
+Database: PostgreSQL
+
+AI and Machine Learning: Python and Scikit-learn
+
+Maps and Logistics: Google Maps API or OpenStreetMap
+
+2.Methodology and Process for Implementation
+
+Farmers register and upload their available products with prices and quantities. Buyers browse the listings and place orders directly. AI predicts demand, while route optimization helps arrange efficient transportation. Payments and order tracking are handled through the platform.
 
 ## Feasibility and Viability
-Remove These Lines
-1. Analysis of the feasibility of the idea
-2. Potential challenges and risks
-3. Strategies for overcoming these challenges
+1.Feasibility of the Idea
+
+TechnoFarm can be developed using existing web technologies, AI tools and mapping services. It can initially be launched as a basic marketplace and gradually improved with advanced features.
+
+2.Potential Challenges and Risks
+
+Limited digital knowledge among farmers, poor internet connectivity in rural areas, product quality and transportation costs may affect implementation.
+
+3.Strategies for Overcoming These Challenges
+
+A simple multilingual interface, support from local Farmer organisations and partnerships with transport providers can help overcome these challenges.
 
 ## Impact and Benefits
-Remove These Lines
-1. Potential impact on the target audience
-2. Benefits of the solution (social, economic, environmental, etc.)
+1.Potential Impact
+
+Farmers benefit from better market access and improved earnings, while consumers get fresh produce at reasonable prices. Bulk buyers also benefit from easier purchasing and direct connections with suppliers.
+
+2.Benefits of the Solution
+
+The platform reduces unnecessary commissions, improves price transparency, minimizes food wastage through demand forecasting and makes agricultural transportation more efficient.
 
 ## Research and References
-Remove These Lines
-1. Details / Links of the reference and research work
+e-NAM: https://enam.gov.in/
+
+AGMARKNET: https://agmarknet.gov.in/
+
+Small Farmers' Agribusiness Consortium: https://sfacindia.com/
+
+OpenStreetMap: https://www.openstreetmap.org/
+
+Ministry of Agriculture and Farmers Welfare: https://agriwelfare.gov.in/
