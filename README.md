@@ -57,6 +57,7 @@ Maps and Logistics: Google Maps API or OpenStreetMap
 2.Methodology and Process for Implementation
 
 Farmers register and upload their available products with prices and quantities. Buyers browse the listings and place orders directly. AI predicts demand, while route optimization helps arrange efficient transportation. Payments and order tracking are handled through the platform.
+![alt text](image.png)
 
 ## Feasibility and Viability
 1.Feasibility of the Idea
